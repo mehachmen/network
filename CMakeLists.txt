@@ -30,3 +30,5 @@ endif()
 # Подпроекты
 add_subdirectory(client_server)
 add_subdirectory(poll_connection)
+add_subdirectory(async_connection)
+
